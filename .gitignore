@@ -1,0 +1,31 @@
+# Root artifacts
+Javis_최종발표.pdf
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# Env
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# Node
+node_modules/
+dist/
+
+# Keys/Certs
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.der
